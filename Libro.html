@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Regreso al Corazón de Dios</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+            color: #334155; /* Slate 700 */
+            transition: font-size 0.2s;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            color: #0f172a; /* Slate 900 */
+        }
+        
+        /* Custom colors for Tailwind */
+        .bg-base { background-color: #f8fafc; }
+        .text-base-content { color: #334155; }
+        .bg-primary { background-color: #0d9488; } /* Teal 600 */
+        .text-primary { color: #0d9488; } /* Teal 600 */
+        .text-accent { color: #f59e0b; } /* Amber 500 */
+        .border-accent { border-color: #f59e0b; } /* Amber 500 */
+        .accent-primary { accent-color: #0d9488; }
+
+        /* Style for active navigation link */
+        .nav-link.active {
+            color: #0d9488; /* Teal 600 */
+            font-weight: bold;
+            border-bottom: 2px solid #0d9488; /* Teal 600 */
+        }
+
+        /* Styling for the header image */
+        .header-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.7)), url('https://placehold.co/1200x800/0d9488/f8fafc?text=Esperanza');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Custom styling for blockquotes */
+        blockquote {
+            border-left: 4px solid #0d9488; /* Teal 600 */
+            padding-left: 1rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #475569; /* Slate 600 */
+        }
+
+        /* Style for the explanation of the biblical quote */
+        .cita-explicacion {
+            background-color: #f1f5f9; /* Slate 100 */
+            border-left: 4px solid #f59e0b; /* Amber 500 */
+            padding: 0.75rem 1rem;
+            margin-top: -0.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            margin: 2rem 0;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0; /* Slate 200 */
+        }
+
+        th {
+            background-color: #f1f5f9; /* Slate 100 */
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-base text-base-content">
+
+    <!-- Navigation Menu -->
+    <nav id="navbar" class="bg-base/90 backdrop-blur-md p-4 sticky top-0 z-50 transition-shadow duration-300 shadow-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-accent">El Regreso a Dios</a>
+            <div class="hidden md:flex space-x-6" id="nav-links">
+                <a href="#part1" class="nav-link hover:text-primary transition">Parte I</a>
+                <a href="#part2" class="nav-link hover:text-primary transition">Parte II</a>
+                <a href="#part3" class="nav-link hover:text-primary transition">Parte III</a>
+                <a href="#part4" class="nav-link hover:text-primary transition">Parte IV</a>
+            </div>
+            <button id="menu-btn" class="md:hidden">
+                <i class="fas fa-bars text-2xl text-accent"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden flex-col items-center mt-4 space-y-4">
+            <a href="#part1" class="nav-link-mobile hover:text-primary transition w-full text-center py-2">Parte I</a>
+            <a href="#part2" class="nav-link-mobile hover:text-primary transition w-full text-center py-2">Parte II</a>
+            <a href="#part3" class="nav-link-mobile hover:text-primary transition w-full text-center py-2">Parte III</a>
+            <a href="#part4" class="nav-link-mobile hover:text-primary transition w-full text-center py-2">Parte IV</a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-bg py-24 md:py-32 text-center text-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">El Regreso al Corazón de Dios</h1>
+            <p class="text-lg md:text-2xl italic">Un Manual Bíblico sobre el Arrepentimiento</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Article Sections -->
+        <article id="part1" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 border-l-4 border-accent pl-4">Parte I: El Fundamento del Arrepentimiento</h2>
+            <p class="text-xl italic mb-8">¿Qué Significa Realmente Volver a Dios?</p>
+
+            <section id="section1" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 1: Más Allá del Remordimiento: Descifrando el Lenguaje Bíblico del Cambio</h3>
+                 <p class="mb-4 leading-relaxed">Para comprender la profundidad del arrepentimiento bíblico, es imperativo ir más allá de las nociones culturales de "sentirse mal" o "pedir disculpas". Las Escrituras, en sus idiomas originales, pintan un cuadro mucho más rico, dinámico y transformador. El arrepentimiento no es meramente una emoción; es un movimiento, una reorientación completa del ser humano en relación con su Creador. Para construir una base sólida, debemos escuchar atentamente las palabras que Dios mismo inspiró para describir este regreso vital a Él.</p>
+                <div class="md:flex md:space-x-8 items-start">
+                    <div class="md:w-2/3">
+                        <h4 class="font-bold mt-6 text-lg">El Concepto Hebreo del Movimiento: Shuv (שׁוּב)</h4>
+                        <p class="mb-4 leading-relaxed">En el Antiguo Testamento, la palabra más utilizada para describir el arrepentimiento es el verbo hebreo <em>shuv</em>. Este término aparece más de mil veces y su significado fundamental es físico y direccional: "volverse", "regresar" o "retornar". La imagen que evoca es la de una persona que camina por un sendero equivocado, un camino que conduce a un territorio peligroso y a la muerte espiritual. <em>Shuv</em> es el acto deliberado de detenerse, dar un giro completo de 180 grados y comenzar a caminar en la dirección opuesta, de regreso a un lugar seguro y conocido.</p>
+                        <p class="mb-4 leading-relaxed">Este concepto es inherentemente relacional y está profundamente arraigado en la teología del pacto de Israel. El arrepentimiento como <em>shuv</em> no es un viaje hacia un destino desconocido; es un regreso a casa. Implica volver a un estado de comunión con Dios que se había abandonado, regresar a una relación de pacto que se había violado. No es posible "regresar" a un lugar donde nunca se ha estado. Por eso, los profetas llamaban constantemente a Israel, el pueblo del pacto de Dios, a que "volviera" a Él. Esta dinámica se resume perfectamente en la promesa recíproca de Dios en Zacarías 1:3: "Volveos a mí, dice Jehová de los ejércitos, y yo me volveré a vosotros". El arrepentimiento, por tanto, no es solo la acción de apartarse del pecado, sino también el movimiento positivo de volverse hacia Dios para restaurar la comunión.</p>
+                        
+                        <h4 class="font-bold mt-6 text-lg">El Concepto Hebreo de la Emoción: Nacham (נָחַם)</h4>
+                        <p class="mb-4 leading-relaxed">Junto a <em>shuv</em>, encontramos otro término hebreo, <em>nacham</em>, que añade una dimensión emocional crucial. <em>Nacham</em> significa "sentir pesar", "lamentar", "afligirse" o "cambiar de parecer" en un sentido profundo y visceral. Mientras que <em>shuv</em> describe la acción externa del cambio de dirección, <em>nacham</em> describe el dolor interno que a menudo lo motiva.</p>
+                        <p class="mb-4 leading-relaxed">Curiosamente, este término se aplica con frecuencia a Dios en las Escrituras, como en Génesis 6:6, donde se dice que "se arrepintió Jehová de haber hecho hombre en la tierra, y le dolió en su corazón". Esto no significa que Dios pecó o cometió un error. Más bien, es un lenguaje antropomórfico (que atribuye características humanas a Dios para nuestra comprensión) que expresa la profundidad del dolor y la aflicción de Dios ante la maldad humana. Revela Su cambio de disposición, pasando de la bendición al juicio. Cuando se aplica a los seres humanos, como en el caso de Job, quien declara "me aborrezco, y me arrepiento [nacham] en polvo y ceniza" (Job 42:6), denota un profundo remordimiento y dolor por el pecado cometido. <em>Nacham</em> es el corazón quebrantado que acompaña al giro de 180 grados de <em>shuv</em>.</p>
+                        
+                        <h4 class="font-bold mt-6 text-lg">El Concepto Griego de la Mente: Metanoia (μετάνοια)</h4>
+                        <p class="mb-4 leading-relaxed">Al llegar al Nuevo Testamento, el concepto de arrepentimiento se profundiza y se interioriza con la palabra griega predominante: <em>metanoia</em>. Etimológicamente, la palabra se compone de <em>meta</em> ("después" o "cambio") y <em>nous</em> ("mente"). Su significado literal es, por tanto, "un cambio de mente" o un "pensamiento posterior". Sin embargo, esto no debe entenderse como un simple cambio de opinión superficial. <em>Metanoia</em> denota una transformación radical y fundamental de la mente, la perspectiva, los valores y el propósito de una persona.</p>
+                        <p class="mb-4 leading-relaxed">El contexto del Nuevo Testamento dota a <em>metanoia</em> de un significado profundamente soteriológico (relacionado con la salvación). No es solo un cambio de mente sobre cualquier cosa, sino un cambio de mente acerca de las realidades más importantes: el pecado y Jesucristo. Implica un cambio de actitud hacia el pecado, pasando de amarlo, justificarlo o ignorarlo, a reconocerlo como una ofensa contra Dios y desear abandonarlo. Aún más fundamentalmente, implica un cambio de mente acerca de quién es Jesús: de verlo como un simple hombre, un profeta, o incluso un blasfemo, a reconocerlo como el Mesías, el Señor y el único Salvador. Por lo tanto, el llamado de Jesús en Marcos 1:15, "arrepentíos [metanoeite], y creed en el evangelio", une inseparablemente esta transformación de la mente con el acto de la fe.</p>
+                        
+                        <h4 class="font-bold mt-6 text-lg">El Concepto Griego del Retorno: Epistrepho (ἐπιστρέφω)</h4>
+                        <p class="mb-4 leading-relaxed">El Nuevo Testamento también utiliza el verbo <em>epistrepho</em>, que es el equivalente griego directo del hebreo <em>shuv</em>. Significa "volverse" o "convertirse" y, al igual que su contraparte hebrea, describe la acción de dar la vuelta.</p>
+                        <blockquote class="my-4 text-lg">
+                            "Así que, <u>arrepentíos</u> y <u>convertíos</u>, para que sean <u>borrados vuestros pecados</u>; para que vengan de la presencia del Señor tiempos de refrigerio." (Hechos 3:19)
+                        </blockquote>
+                        <div class="cita-explicacion">
+                            <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> Este versículo une magistralmente los dos conceptos clave. "Arrepentíos" (metanoia) es el cambio interno de mentalidad, mientras que "convertíos" (epistrepho) es la acción externa de volverse hacia Dios. La cita muestra que ambos son necesarios para recibir el perdón y la restauración.</p>
+                        </div>
+                        <p class="mb-4 leading-relaxed">Esta progresión desde el Antiguo Testamento al Nuevo no presenta una contradicción, sino una revelación progresiva. El Antiguo Testamento, con su enfoque en el pacto nacional de Israel, describe el arrepentimiento principalmente en términos de acciones corporativas y observables: abandonar ídolos, volver a la ley. <em>Shuv</em> es el verbo perfecto para esta realidad externa. El Nuevo Testamento, con la venida de Cristo y la morada del Espíritu Santo, ilumina el motor interno que impulsa esa acción: la mente transformada. Por lo tanto, <em>metanoia</em> no reemplaza a <em>shuv/epistrepho</em>, sino que lo explica. Un verdadero "giro de 180 grados" solo es posible y sostenible si está precedido por una genuina "transformación de la mente". El arrepentimiento bíblico es, en consecuencia, un todo unificado: una mente transformada por la gracia de Dios que resulta inevitablemente en una vida reorientada hacia Él.</p>
+                    </div>
+                    <div class="md:w-1/3 mt-6 md:mt-0">
+                        <img src="https://placehold.co/600x400/0d9488/f8fafc?text=Cambio" alt="Un camino que se bifurca, simbolizando la decisión del arrepentimiento." class="rounded-lg shadow-lg w-full">
+                    </div>
+                </div>
+                 <div class="overflow-x-auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Término</th>
+                                <th>Idioma</th>
+                                <th>Significado Literal</th>
+                                <th>Implicación Teológica Clave</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Shuv (שׁוּב)</td>
+                                <td>Hebreo</td>
+                                <td>Volver, regresar</td>
+                                <td>Un giro de 180 grados, abandonando el pecado para retornar a la comunión del pacto con Dios.</td>
+                            </tr>
+                            <tr>
+                                <td>Nacham (נָחַם)</td>
+                                <td>Hebreo</td>
+                                <td>Sentir pesar, lamentar</td>
+                                <td>El profundo dolor y la aflicción emocional por el pecado.</td>
+                            </tr>
+                            <tr>
+                                <td>Teshuvá (תְּשׁוּבָה)</td>
+                                <td>Hebreo</td>
+                                <td>Retorno</td>
+                                <td>Concepto judío que encapsula el proceso de regresar a la esencia pura del alma y a Dios.</td>
+                            </tr>
+                            <tr>
+                                <td>Metanoia (μετάνοια)</td>
+                                <td>Griego</td>
+                                <td>Cambio de mente</td>
+                                <td>Una transformación fundamental del pensamiento, especialmente acerca de Cristo y el pecado.</td>
+                            </tr>
+                            <tr>
+                                <td>Metamelomai (μεταμέλομαι)</td>
+                                <td>Griego</td>
+                                <td>Sentir remordimiento</td>
+                                <td>Un lamento centrado en las consecuencias, no necesariamente en la ofensa a Dios.</td>
+                            </tr>
+                            <tr>
+                                <td>Epistrepho (ἐπιστρέφω)</td>
+                                <td>Griego</td>
+                                <td>Volverse, convertirse</td>
+                                <td>La acción externa de dar la vuelta, resultado de la metanoia interna.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="section2" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 2: La Tristeza que da Vida y la Tristeza que Mata (2 Corintios 7:9-10)</h3>
+                 <p class="mb-4 leading-relaxed">No toda tristeza por el pecado es igual ante los ojos de Dios. El apóstol Pablo, en su segunda carta a la iglesia de Corinto, establece una distinción crucial que yace en el corazón mismo del arrepentimiento genuino.</p>
+                 <blockquote class="my-4 text-lg">
+                    "Porque la <u>tristeza que es según Dios produce arrepentimiento para salvación</u>, de lo cual no hay que arrepentirse; pero la <u>tristeza del mundo produce muerte</u>." (2 Corintios 7:10)
+                </blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> Pablo establece aquí el diagnóstico definitivo. No todo dolor por el pecado es beneficioso. La cita es fundamental porque nos obliga a examinar la fuente y el enfoque de nuestra tristeza: si nos lleva a la desesperación (tristeza del mundo) o si nos impulsa hacia la gracia y la salvación (tristeza según Dios).</p>
+                </div>
+                <h4 class="font-bold mt-6 text-lg">El Remordimiento Estéril: Metamelomai</h4>
+                <p class="mb-4 leading-relaxed">La "tristeza del mundo" se manifiesta en lo que las Escrituras describen con la palabra griega <em>metamelomai</em>: un remordimiento o pesar, a menudo centrado en las terribles consecuencias de nuestras acciones más que en la ofensa a Dios. El ejemplo paradigmático de esta tristeza mortal es Judas Iscariote. Después de traicionar a Jesús, Mateo 27:3 nos dice que, "viendo que era condenado, devolvió arrepentido [metameletheis] las treinta piezas de plata". Judas sintió un profundo pesar. Reconoció la magnitud de su error ("he pecado entregando sangre inocente"), e incluso intentó deshacer el daño devolviendo el dinero.</p>
+                <p class="mb-4 leading-relaxed">Sin embargo, su dolor era egocéntrico. Estaba consumido por su propia culpa, por la irrevocabilidad de su acto y por el horror de sus consecuencias. Su tristeza no lo impulsó hacia la fuente del perdón, Jesucristo, sino que lo aisló en su propia desesperación. Se centró en su fracaso, no en la gracia del Salvador. Esta tristeza, desconectada de la esperanza de la redención, lo llevó a la autodestrucción: "y saliendo, fue y se ahorcó" (Mateo 27:5). La tristeza de Judas es un ejemplo trágico de un dolor que se vuelve hacia adentro y consume al individuo, produciendo la muerte espiritual y física que Pablo describe.</p>
+                <h4 class="font-bold mt-6 text-lg">El Arrepentimiento Fructífero: Metanoia</h4>
+                <p class="mb-4 leading-relaxed">En agudo contraste, la "tristeza que es según Dios" es un dolor que, aunque intenso, es inherentemente teocéntrico, es decir, centrado en Dios. Este dolor produce <em>metanoia</em>, una transformación que conduce a la vida y la restauración. El modelo de esta tristeza vivificante es Simón Pedro. Después de negar a su Señor tres veces, culminando con maldiciones y juramentos, el gallo cantó. En ese momento, Lucas nos da un detalle conmovedor: "Entonces, vuelto el Señor, miró a Pedro; y Pedro se acordó de la palabra del Señor... Y Pedro, saliendo fuera, lloró amargamente" (Lucas 22:61-62).</p>
+                <p class="mb-4 leading-relaxed">El dolor de Pedro no fue menos intenso que el de Judas, pero su enfoque fue radicalmente diferente. Su llanto no fue provocado por el miedo al castigo, sino por la mirada de amor y dolor de su Señor. Su corazón se quebrantó no por las consecuencias para sí mismo, sino por haber traicionado la relación con Aquel a quien amaba. Su tristeza era relacional. Este dolor teocéntrico no lo condujo al aislamiento y la desesperación, sino de vuelta a la comunidad de los discípulos y, en última instancia, a la playa donde el Cristo resucitado lo restauraría con gracia y lo re-comisionaría para el servicio. La tristeza de Pedro, al estar dirigida hacia Dios, se convirtió en el canal a través del cual fluyó la gracia restauradora.</p>
+            </section>
+
+            <section id="section3" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 3: El Rol del Espíritu Santo: La Convicción que Guía al Hogar</h3>
+                <div class="md:flex md:space-x-8 items-center">
+                     <div class="md:w-1/3 mb-6 md:mb-0">
+                        <img src="https://placehold.co/600x400/1d4ed8/f8fafc?text=Convicción" alt="Una paloma blanca, símbolo del Espíritu Santo." class="rounded-lg shadow-lg w-full">
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="mb-4 leading-relaxed">El arrepentimiento genuino no es un logro humano. Nadie puede, por su propia fuerza de voluntad o claridad moral, producir la transformación de mente y corazón que Dios requiere. Es una obra enteramente sobrenatural, iniciada, guiada y efectuada por la tercera persona de la Trinidad: el Espíritu Santo. Antes de que una persona pueda volverse a Dios, el Espíritu de Dios debe primero obrar en su corazón.</p>
+                         <blockquote class="my-4 text-lg">
+                            "Y cuando él venga, <u>convencerá al mundo de pecado, de justicia y de juicio</u>." (Juan 16:8)
+                        </blockquote>
+                        <div class="cita-explicacion">
+                            <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> Esta cita revela que el arrepentimiento no se origina en nosotros. Es el Espíritu Santo quien primero debe abrir nuestros ojos a nuestra condición de pecado, a la justicia perfecta que solo se encuentra en Cristo y al juicio seguro que nos espera sin Él. Su convicción es el primer paso indispensable en el camino de regreso a Dios.</p>
+                        </div>
+                        <p class="mb-2 leading-relaxed"><strong>1. Convicción de Pecado:</strong> El Espíritu Santo expone la verdadera naturaleza del pecado. Jesús especifica el pecado fundamental del cual el Espíritu convence al mundo: "por cuanto no creen en mí" (Juan 16:9).</p>
+                        <p class="mb-2 leading-relaxed"><strong>2. Convicción de Justicia:</strong> El Espíritu convence al mundo de la justicia perfecta de Cristo, evidenciada por Su ascensión al Padre ("por cuanto voy al Padre, y no me veréis más", Juan 16:10).</p>
+                        <p class="mb-2 leading-relaxed"><strong>3. Convicción de Juicio:</strong> Finalmente, el Espíritu convence de la realidad del juicio, como una sentencia ya ejecutada sobre el "príncipe de este mundo", Satanás (Juan 16:11).</p>
+                        <h4 class="font-bold mt-6 text-lg">Diferenciando la Convicción de la Acusación</h4>
+                        <p class="mb-4 leading-relaxed">La convicción del Espíritu Santo opera como un cirujano experto. Su propósito no es condenar, sino sanar. Es específica, señalando un pecado particular no para avergonzarnos, sino para llevarnos al arrepentimiento y a la cruz. La acusación de Satanás, por otro lado, opera como un fiscal despiadado cuyo único objetivo es la condena (Apocalipsis 12:10). Su voz es a menudo general y vaga, atacando nuestra identidad. En resumen, la convicción del Espíritu nos lleva a Cristo. La acusación del enemigo nos aleja de Él.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+        
+        <article id="part2" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 border-l-4 border-accent pl-4">Parte II: El Retrato del Arrepentimiento</h2>
+             <p class="text-xl italic mb-8">Vidas Transformadas en las Escrituras</p>
+
+            <section id="section4" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 4: El Clamor de un Rey Quebrantado: El Arrepentimiento de David en el Salmo 51</h3>
+                <p class="mb-4 leading-relaxed">El Salmo 51 se erige como el monumento más elocuente al arrepentimiento personal en toda la Escritura. Compuesto por el rey David después de ser confrontado por el profeta Natán por su pecado de adulterio con Betsabé y el asesinato de su esposo, Urías (2 Samuel 11-12), este salmo es una ventana al alma de un hombre quebrantado ante un Dios santo.</p>
+                <h4 class="font-bold mt-6 text-lg">Confesión sin Excusas (vv. 1-4)</h4>
+                <p class="mb-4 leading-relaxed">David comienza su oración no con justificaciones, sino con un clamor desesperado por la gracia. Su única base de apelación es el carácter de Dios: Su misericordia y Su compasión. Asume plena responsabilidad, llamando a sus acciones "rebeliones", "maldad", "pecado".</p>
+                <blockquote class="my-4 text-lg">"<u>Contra ti, contra ti solo he pecado</u>, y he hecho lo malo delante de tus ojos" (Salmo 51:4a)</blockquote>
+                 <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> David entiende que aunque sus pecados tuvieron víctimas humanas, la ofensa fundamental fue vertical. Esta confesión teocéntrica es la marca de un arrepentimiento genuino.</p>
+                </div>
+                 <h4 class="font-bold mt-6 text-lg">Reconocimiento de la Naturaleza Pecaminosa (v. 5)</h4>
+                <p class="mb-4 leading-relaxed">"He aquí, en maldad he sido formado, y en pecado me concibió mi madre" (v. 5). David no está culpando a sus padres; está reconociendo la doctrina del pecado original: que su problema no es simplemente que comete pecados, sino que es un pecador por naturaleza.</p>
+                <h4 class="font-bold mt-6 text-lg">Anhelo de Purificación Interna (vv. 6-12)</h4>
+                <p class="mb-4 leading-relaxed">David no pide simplemente un perdón judicial, sino una transformación interior. Su mayor temor no es el castigo, sino la pérdida de la comunión con Dios.</p>
+                 <blockquote class="my-4 text-lg">"<u>Crea en mí, oh Dios, un corazón limpio</u>, Y <u>renueva un espíritu recto</u> dentro de mí." (Salmo 51:10)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> David no pide una simple reparación, sino una re-creación. Reconoce que su problema es tan profundo que solo una intervención sobrenatural de Dios puede cambiar su naturaleza interna, demostrando que el verdadero arrepentimiento anhela una transformación radical.</p>
+                </div>
+                <h4 class="font-bold mt-6 text-lg">El Fruto de la Restauración (vv. 13-17)</h4>
+                <p class="mb-4 leading-relaxed">Una vez perdonado, su respuesta natural es testificar y adorar. Entiende lo que Dios realmente desea:</p>
+                <blockquote class="my-4 text-lg">"Los sacrificios de Dios son el <u>espíritu quebrantado</u>; al <u>corazón contrito y humillado</u> no despreciarás tú, oh Dios." (Salmo 51:17)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> David comprende que Dios valora la actitud interna del corazón por encima de cualquier ritual externo. Un espíritu quebrantado y un corazón humilde son la verdadera esencia del arrepentimiento que agrada a Dios.</p>
+                </div>
+            </section>
+
+            <section id="section5" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 5: La Restauración de un Discípulo Caído: La Negación y Reafirmación de Pedro</h3>
+                <div class="md:flex md:space-x-8 items-center">
+                    <div class="md:w-2/3">
+                        <h4 class="font-bold mt-6 text-lg">La Caída: Confianza Propia y Temor (Lucas 22:54-62)</h4>
+                        <p class="mb-4 leading-relaxed">La caída de Pedro comenzó con su audaz confianza en sí mismo: "Señor, dispuesto estoy a ir contigo no sólo a la cárcel, sino también a la muerte" (Lucas 22:33). Esta presunción lo preparó para el fracaso.</p>
+                        <blockquote class="my-4 text-lg">"Entonces, vuelto el Señor, <u>miró a Pedro</u>; y Pedro se acordó de la palabra del Señor... Y Pedro, saliendo fuera, <u>lloró amargamente</u>." (Lucas 22:61-62)</blockquote>
+                         <div class="cita-explicacion">
+                            <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> Una simple mirada de su Señor lo quebrantó. Su llanto amargo representa la "tristeza según Dios", un dolor genuino por haber fallado a Aquel que amaba, el catalizador para su eventual restauración.</p>
+                        </div>
+                        <h4 class="font-bold mt-6 text-lg">La Restauración: Gracia y Re-comisión (Juan 21:15-19)</h4>
+                        <p class="mb-4 leading-relaxed">En Juan 21, el Cristo resucitado no reprende a Pedro, sino que lo restaura. Le hace tres preguntas, una por cada negación: "¿Me amas?". Con cada respuesta afirmativa, Jesús le da una comisión: "Apacienta mis ovejas". Jesús no solo perdona a Pedro; lo restaura a su llamado apostólico. Su mayor fracaso, una vez redimido, se convirtió en el fundamento de un ministerio más empático y compasivo.</p>
+                    </div>
+                     <div class="md:w-1/3 mt-6 md:mt-0">
+                        <img src="https://placehold.co/600x400/be123c/f8fafc?text=Restauración" alt="Manos extendidas en señal de ayuda y perdón." class="rounded-lg shadow-lg w-full">
+                    </div>
+                </div>
+            </section>
+            
+            <section id="section6" class="mb-12">
+                 <h3 class="text-2xl font-bold mb-4 text-primary">Sección 6: Frutos Dignos de Arrepentimiento: Zaqueo y la Ciudad de Nínive</h3>
+                 <p class="mb-4 leading-relaxed">Juan el Bautista exigía una evidencia externa del arrepentimiento.</p>
+                 <blockquote class="my-4 text-lg">"Haced, pues, <u>frutos dignos de arrepentimiento</u>." (Mateo 3:8)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> Esta cita establece el principio fundamental de que el arrepentimiento no es solo un sentimiento o una declaración, sino una transformación que debe ser visible. Los "frutos" son las acciones, actitudes y cambios de vida que demuestran la autenticidad del cambio interno.</p>
+                </div>
+                <h4 class="font-bold mt-6 text-lg">Arrepentimiento Individual y Gozoso: Zaqueo (Lucas 19:1-10)</h4>
+                <p class="mb-4 leading-relaxed">Zaqueo, el jefe de los publicanos, fue transformado por la invitación de gracia de Jesús. El fruto de su arrepentimiento fue espontáneo, generoso y radicalmente práctico.</p>
+                 <blockquote class="my-4 text-lg">"Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, <u>la mitad de mis bienes doy a los pobres</u>; y si en algo he defraudado a alguno, <u>se lo devuelvo cuadruplicado</u>." (Lucas 19:8)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> La declaración de Zaqueo es el "fruto" visible de su arrepentimiento. Su corazón, antes dominado por la codicia, ahora produce generosidad y restitución. Sus acciones van más allá de lo requerido por la ley, demostrando un cambio de valores radical y genuino.</p>
+                </div>
+                <h4 class="font-bold mt-6 text-lg">Arrepentimiento Corporativo y Sobrio: Nínive (Jonás 3)</h4>
+                <p class="mb-4 leading-relaxed">La capital del brutal Imperio Asirio respondió al mensaje de juicio de Jonás con un arrepentimiento unánime. Proclamaron ayuno, se vistieron de cilicio y clamaron a Dios. El decreto real ordenaba: "conviértase cada uno de su mal camino, de la rapiña que hay en sus manos" (Jonás 3:8). El fruto de Nínive fue un lamento nacional y un cese deliberado de la maldad, y Dios respondió con misericordia.</p>
+            </section>
+        </article>
+
+        <article id="part3" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 border-l-4 border-accent pl-4">Parte III: La Práctica del Arrepentimiento</h2>
+            <p class="text-xl italic mb-8">Viviendo una Vida de Retorno Continuo</p>
+
+            <section id="section7" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 7: El Arrepentimiento en el Antiguo y el Nuevo Pacto</h3>
+                <p class="mb-4 leading-relaxed">Bajo el Antiguo Pacto, el arrepentimiento estaba ligado a la Ley y al sistema de sacrificios, que no podían cambiar el corazón. El Nuevo Pacto, inaugurado por Cristo, es superior.</p>
+                <blockquote class="my-4 text-lg">"Porque este es el pacto que haré... <u>Pondré mis leyes en la mente de ellos</u>, Y <u>sobre su corazón las escribiré</u>." (Hebreos 8:10)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> El arrepentimiento en el Nuevo Pacto ya no es un esfuerzo por obedecer una ley externa, sino la respuesta de un corazón que ha sido internamente transformado por Dios. El deseo de volver a Él surge de una nueva naturaleza implantada por el Espíritu Santo.</p>
+                </div>
+                <p class="mb-4 leading-relaxed">El arrepentimiento ya no es un intento de construir un puente hacia Dios; es el gozo de caminar por el puente que Cristo ya construyó. Esta comprensión libera al creyente de una mentalidad legalista y le permite abrazar el arrepentimiento como la práctica gozosa de mantenerse cerca de Aquel que lo ha salvado por completo.</p>
+            </section>
+
+            <section id="section8" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 8: La Lucha Continua: El Arrepentimiento en la Vida del Creyente (Romanos 7)</h3>
+                <p class="mb-4 leading-relaxed">En Romanos 7, Pablo describe la batalla interna del creyente: "Porque lo que hago, no lo entiendo; pues no hago lo que quiero, sino lo que aborrezco, eso hago" (v. 15). Esta lucha no es una señal de fracaso, sino evidencia de regeneración.</p>
+                <blockquote class="my-4 text-lg">"¡Miserable de mí! ¿quién me librará de este cuerpo de muerte? <u>¡Gracias doy a Dios, por Jesucristo Señor nuestro!</u>" (Romanos 7:24-25a)</blockquote>
+                <div class="cita-explicacion">
+                    <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> La solución a nuestra lucha continua no es nuestro esfuerzo, sino la obra de Cristo. El arrepentimiento diario es un acto de fe que constantemente nos redirige a nuestro Salvador. La doctrina de la "perseverancia de los santos" asegura que Dios nos preservará en esta lucha hasta el final.</p>
+                </div>
+            </section>
+
+            <section id="section9" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 9: La Disciplina de la Confesión y la Comunidad</h3>
+                 <div class="md:flex md:space-x-8 items-center">
+                     <div class="md:w-1/3 mb-6 md:mb-0">
+                        <img src="https://placehold.co/600x400/6c71c4/f8fafc?text=Comunidad" alt="Un grupo de personas apoyándose mutuamente." class="rounded-lg shadow-lg w-full">
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="mb-4 leading-relaxed">El arrepentimiento no está destinado a ser un camino solitario.</p>
+                        <blockquote class="my-4 text-lg">"<u>Confesaos vuestras ofensas unos a otros</u>, y <u>orad unos por otros</u>, para que seáis sanados." (Santiago 5:16)</blockquote>
+                        <div class="cita-explicacion">
+                            <p class="text-sm"><strong class="font-bold">Relación con el tema:</strong> La confesión mutua no es para salvación, sino para "sanidad" relacional, emocional y espiritual. Sacar el pecado a la luz dentro de una comunidad de confianza rompe su poder y nos ayuda en nuestro camino de santificación.</p>
+                        </div>
+                        <p class="mb-4 leading-relaxed">El pecado prospera en el aislamiento. La confesión mutua desarma el orgullo. Cuando admitimos nuestras debilidades, invitamos a la gracia a entrar en nuestras luchas. La respuesta bíblica a la confesión no es el juicio, sino la oración intercesora.</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+        
+        <article id="part4" class="mb-16 scroll-mt-20">
+             <h2 class="text-3xl font-bold mb-6 border-l-4 border-accent pl-4">Parte IV: El Legado del Arrepentimiento – Conclusión y Recursos</h2>
+            
+            <section id="section10" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Sección 10: Síntesis Final: El Ritmo de la Vida Cristiana</h3>
+                <p class="mb-4 leading-relaxed">Hemos visto que el arrepentimiento es mucho más que un simple remordimiento; es una transformación de la mente que conduce a una reorientación completa de la vida. Para el creyente del Nuevo Pacto, el arrepentimiento no es un evento único, ni una penitencia sombría. Es el ritmo constante y gozoso del corazón regenerado. Es la práctica diaria de alinear nuestras vidas con la nueva naturaleza que Dios nos ha dado.</p>
+                <p class="mb-4 leading-relaxed">El arrepentimiento no es una carga que debemos soportar, sino un don que debemos abrazar. Es la evidencia de que el Espíritu de Dios está vivo y activo en nosotros. Es el camino a través del cual experimentamos una comunión cada vez más profunda e íntima con nuestro Padre celestial. Es el acto de exhalar constantemente la confesión y la dependencia, e inhalar incesantemente la gracia, el perdón y el poder para vivir para Su gloria.</p>
+            </section>
+
+            <section id="appendixA" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Apéndice A: Guía de Estudio por Pasajes Clave</h3>
+                <ul class="list-disc list-inside space-y-4">
+                    <li><strong>2 Crónicas 7:14:</strong> ¿Qué cuatro acciones pide Dios a "mi pueblo" y qué tres cosas promete a cambio?</li>
+                    <li><strong>Salmo 32:1-5:</strong> ¿Cuáles fueron las consecuencias de no confesar el pecado y cuál fue la respuesta de Dios a la confesión?</li>
+                    <li><strong>Isaías 55:6-7:</strong> ¿Qué debe dejar el impío y cuál es la naturaleza del perdón de Dios?</li>
+                    <li><strong>Joel 2:12-13:</strong> ¿Qué significa "rasgad vuestro corazón, y no vuestros vestidos"?</li>
+                    <li><strong>Lucas 15:</strong> ¿Qué nos enseña la reacción del padre sobre el corazón de Dios hacia el pecador arrepentido?</li>
+                    <li><strong>Hechos 2:38:</strong> ¿Cómo se conecta el arrepentimiento con la recepción del Espíritu Santo?</li>
+                    <li><strong>Apocalipsis 2-3:</strong> Cinco de las siete iglesias son llamadas al arrepentimiento. ¿De qué pecados específicos debe arrepentirse cada una?</li>
+                </ul>
+            </section>
+
+             <section id="appendixB" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Apéndice B: Preguntas Frecuentes sobre el Arrepentimiento</h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="font-bold text-lg">¿Puedo pecar tanto que Dios no me perdone?</h4>
+                        <p>No. El único estado imperdonable es la blasfemia contra el Espíritu Santo, que se entiende como un rechazo final y endurecido de la obra de Cristo. Para aquel que tiene un corazón que desea arrepentirse, la puerta del perdón siempre está abierta.</p>
+                        <blockquote class="my-4 text-lg">"Si <u>confesamos nuestros pecados</u>, él es <u>fiel y justo para perdonar</u> nuestros pecados, y <u>limpiarnos de toda maldad</u>." (1 Juan 1:9)</blockquote>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg">¿Cómo sé si mi arrepentimiento es genuino o solo remordimiento?</h4>
+                        <p>El remordimiento se centra en uno mismo. El arrepentimiento genuino se centra en Dios, se aflige por haber ofendido a un Padre amoroso, y produce un cambio de comportamiento observable.</p>
+                    </div>
+                     <div>
+                        <h4 class="font-bold text-lg">Si soy verdaderamente salvo, ¿por qué sigo pecando?</h4>
+                        <p>Esta es la lucha normal de la santificación (Romanos 7). Su salvación es segura. El hecho de que usted luche contra el pecado es una señal de que es verdaderamente salvo.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg">¿Tengo que confesar cada pecado a otra persona?</h4>
+                        <p>No, la confesión para el perdón judicial se hace a Dios. Sin embargo, Santiago 5:16 nos anima a confesarnos unos a otros para "sanidad" relacional y espiritual. Es sabio confesar pecados habituales a un creyente de confianza para recibir apoyo y oración.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="appendixC" class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">Apéndice C: Glosario de Términos Teológicos</h3>
+                 <ul class="list-disc list-inside space-y-2">
+                    <li><strong>Exégesis:</strong> La interpretación crítica y cuidadosa de un texto bíblico para descubrir su significado original.</li>
+                    <li><strong>Justificación:</strong> Acto legal de Dios por el cual declara justo a un pecador creyente, únicamente por la fe en la justicia de Jesucristo.</li>
+                    <li><strong>Pacto:</strong> Un acuerdo solemne y vinculante entre Dios y la humanidad.</li>
+                    <li><strong>Regeneración:</strong> La obra sobrenatural del Espíritu Santo por la cual un pecador recibe nueva vida espiritual ("nacer de nuevo").</li>
+                    <li><strong>Santificación:</strong> El proceso continuo por el cual el Espíritu Santo conforma a un creyente a la imagen de Cristo.</li>
+                    <li><strong>Soteriología:</strong> La rama de la teología que estudia la doctrina de la salvación.</li>
+                </ul>
+            </section>
+        </article>
+
+    </main>
+
+    <!-- Font Size Controller -->
+    <div id="font-controller" class="fixed bottom-5 right-5 z-50">
+        <div id="slider-container" class="hidden absolute bottom-20 right-0 bg-white p-4 rounded-lg shadow-2xl w-56 transition-all duration-300 transform origin-bottom-right">
+            <label for="font-slider" class="block text-sm font-medium text-slate-700 mb-2">Ajustar Tamaño de Texto</label>
+            <input type="range" id="font-slider" min="80" max="150" value="100" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-primary">
+            <div class="flex justify-between text-xs text-slate-500 mt-1">
+                <span>Pequeño</span>
+                <span>Grande</span>
+            </div>
+        </div>
+        <button id="font-toggle-btn" class="bg-primary text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+            <i class="fas fa-font text-2xl"></i>
+        </button>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-primary/10 py-6 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2025 - Un recurso para la reflexión espiritual.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+            });
+
+            // Close mobile menu when a link is clicked
+            const mobileLinks = document.querySelectorAll('#mobile-menu a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                });
+            });
+
+            // Active section highlighting on scroll
+            const sections = document.querySelectorAll('article[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.4
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            const linkHref = link.getAttribute('href');
+                            if (linkHref === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+
+            // Add shadow to navbar on scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 10) {
+                    navbar.classList.add('shadow-lg');
+                } else {
+                    navbar.classList.remove('shadow-lg');
+                }
+            });
+
+            // --- Font Size Controller ---
+            const fontToggleBtn = document.getElementById('font-toggle-btn');
+            const sliderContainer = document.getElementById('slider-container');
+            const fontSlider = document.getElementById('font-slider');
+            const htmlEl = document.documentElement;
+
+            // Function to apply font size
+            const applyFontSize = (size) => {
+                htmlEl.style.fontSize = `${size}%`;
+            };
+
+            // Toggle slider visibility
+            fontToggleBtn.addEventListener('click', (e) => {
+                e.stopPropagation(); // Prevent click from closing the panel immediately
+                sliderContainer.classList.toggle('hidden');
+            });
+
+            // Hide slider if clicked outside of it or its toggle button
+            document.addEventListener('click', (e) => {
+                if (!sliderContainer.classList.contains('hidden') && !sliderContainer.contains(e.target) && !fontToggleBtn.contains(e.target)) {
+                    sliderContainer.classList.add('hidden');
+                }
+            });
+
+            // Handle slider input and save preference
+            fontSlider.addEventListener('input', () => {
+                const newSize = fontSlider.value;
+                applyFontSize(newSize);
+                try {
+                    localStorage.setItem('preferredFontSize', newSize);
+                } catch (e) {
+                    console.error("localStorage is not available.", e);
+                }
+            });
+
+            // Load saved font size on page load
+            window.addEventListener('load', () => {
+                try {
+                    const savedSize = localStorage.getItem('preferredFontSize');
+                    if (savedSize) {
+                        fontSlider.value = savedSize;
+                        applyFontSize(savedSize);
+                    }
+                } catch (e) {
+                     console.error("localStorage is not available.", e);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
